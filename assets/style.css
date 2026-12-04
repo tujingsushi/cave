@@ -402,6 +402,31 @@ main > .block:last-child { padding-bottom: clamp(48px, 7vw, 72px); }
   color: var(--accent);
 }
 
+/* ---------- 正文里的图片、音频、视频 ---------- */
+
+.post-body img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.post-body figure { margin: 1.8em 0; }
+
+.post-body figcaption {
+  margin-top: 10px;
+  font-size: 13px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.post-body video,
+.post-body iframe {
+  max-width: 100%;
+  border: 0;
+}
+
+.post-body audio { width: 100%; }
+
 /* ---------- 小屏 ---------- */
 
 @media (max-width: 560px) {
