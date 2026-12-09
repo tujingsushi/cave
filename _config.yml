@@ -35,7 +35,7 @@ defaults:
 
 # 这些文件不参与构建
 exclude:
-  - README.md
+  - docs/
   - Gemfile
   - Gemfile.lock
   - vendor
